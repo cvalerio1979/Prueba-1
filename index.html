@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="description" content="Página de inicio del curso Herramientas, Recursos y Aplicaciones para la Educación Virtual.">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.unsplash.com; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Herramientas, Recursos y Aplicaciones para la Educación Virtual</title>
   <style>
@@ -103,7 +103,6 @@
 
     .objetivos,
     .herramientas,
-    .contacto,
     .ciberseguridad {
       background: white;
       border-radius: 12px;
@@ -134,6 +133,15 @@
     .tarjeta h3 {
       color: var(--color-primario);
       margin-top: 0;
+    }
+
+    .tarjeta img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 0.8rem;
+      border: 1px solid #e5e7eb;
     }
 
     .cta {
@@ -207,7 +215,6 @@
         <a href="#modulos">Módulos</a>
         <a href="#herramientas">Herramientas</a>
         <a href="#ciberseguridad">Ciberseguridad</a>
-        <a href="#contacto">Contacto</a>
       </div>
     </nav>
   </header>
@@ -221,7 +228,7 @@
         participantes explorarán herramientas, estrategias y recursos para diseñar experiencias
         educativas efectivas en línea.
       </p>
-      <a href="#contacto" class="cta">Inscríbete ahora</a>
+      <a href="#modulos" class="cta">Ver módulos</a>
     </section>
 
     <section id="objetivos" class="objetivos">
@@ -238,14 +245,17 @@
       <h2>Módulos del Curso</h2>
       <div class="modulos">
         <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=60" alt="Docente impartiendo clase virtual con estudiantes conectados">
           <h3>Módulo 1: Introducción a la Educación Virtual</h3>
           <p>Explora los conceptos básicos, ventajas y desafíos de la educación en línea.</p>
         </article>
         <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=60" alt="Equipo colaborando con portátiles y videollamada en línea">
           <h3>Módulo 2: Herramientas de Comunicación y Colaboración</h3>
           <p>Aprende a utilizar plataformas que facilitan la interacción entre docentes y estudiantes.</p>
         </article>
         <article class="tarjeta">
+          <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=60" alt="Pantalla con recursos multimedia y analítica de evaluación digital">
           <h3>Módulo 3: Recursos Multimedia y Evaluación Digital</h3>
           <p>Descubre cómo crear materiales interactivos y evaluar el aprendizaje en entornos virtuales.</p>
         </article>
@@ -279,13 +289,6 @@
       </div>
     </section>
 
-    <section id="contacto" class="contacto">
-      <h2>Contacto</h2>
-      <p>
-        Para más información, escribe a:
-        <a href="mailto:educacionvirtual@institucion.edu">educacionvirtual@institucion.edu</a>
-      </p>
-    </section>
   </main>
 
   <footer>
