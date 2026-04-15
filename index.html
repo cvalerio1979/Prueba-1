@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | Herramientas, Recursos y Aplicaciones para la Educación Virtual</title>
+  <style>
+    :root {
+      --azul: #1d4ed8;
+      --azul-oscuro: #1e3a8a;
+      --gris: #f3f4f6;
+      --texto: #1f2937;
+      --blanco: #ffffff;
+      --verde: #059669;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      color: var(--texto);
+      line-height: 1.6;
+      background: var(--gris);
+    }
+
+    header {
+      background: linear-gradient(120deg, var(--azul), var(--azul-oscuro));
+      color: var(--blanco);
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 3vw, 2.8rem);
+      margin-bottom: 0.8rem;
+    }
+
+    header p {
+      max-width: 850px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
+    nav {
+      background: var(--blanco);
+      border-bottom: 1px solid #e5e7eb;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .menu {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0.85rem 1rem;
+      display: flex;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: var(--azul-oscuro);
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem 2rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    section {
+      background: var(--blanco);
+      padding: 1.4rem;
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    h2 {
+      color: var(--azul-oscuro);
+      margin-bottom: 0.75rem;
+      font-size: 1.35rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 1rem;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin-top: 0.8rem;
+    }
+
+    .card {
+      border: 1px solid #dbeafe;
+      border-left: 5px solid var(--azul);
+      border-radius: 12px;
+      padding: 1rem;
+      background: #f8fbff;
+    }
+
+    .cta {
+      display: inline-block;
+      margin-top: 0.8rem;
+      background: var(--verde);
+      color: var(--blanco);
+      text-decoration: none;
+      padding: 0.6rem 1rem;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Herramientas, Recursos y Aplicaciones para la Educación Virtual</h1>
+    <p>
+      Bienvenido(a) al espacio principal del curso. Aquí encontrarás materiales, actividades,
+      recursos digitales y rutas de aprendizaje para fortalecer tus competencias en educación virtual.
+    </p>
+  </header>
+
+  <nav aria-label="Navegación principal">
+    <div class="menu">
+      <a href="#presentacion">Presentación</a>
+      <a href="#objetivos">Objetivos</a>
+      <a href="#modulos">Módulos</a>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="presentacion">
+      <h2>Presentación del curso</h2>
+      <p>
+        Este curso está orientado a docentes y facilitadores que desean diseñar, gestionar y mejorar
+        experiencias de aprendizaje en línea. Integra teoría pedagógica con herramientas prácticas para
+        entornos virtuales.
+      </p>
+    </section>
+
+    <section id="objetivos">
+      <h2>Objetivos de aprendizaje</h2>
+      <ul>
+        <li>Diseñar experiencias de enseñanza para ambientes virtuales.</li>
+        <li>Seleccionar herramientas tecnológicas según objetivos pedagógicos.</li>
+        <li>Crear recursos educativos digitales accesibles e interactivos.</li>
+        <li>Implementar estrategias de evaluación formativa en línea.</li>
+      </ul>
+    </section>
+
+    <section id="modulos">
+      <h2>Módulos del curso</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Módulo 1: Fundamentos</h3>
+          <p>Principios de la educación virtual y diseño instruccional básico.</p>
+        </article>
+        <article class="card">
+          <h3>Módulo 2: Herramientas</h3>
+          <p>Uso pedagógico de plataformas LMS, videoconferencia y recursos colaborativos.</p>
+        </article>
+        <article class="card">
+          <h3>Módulo 3: Recursos</h3>
+          <p>Creación de contenidos interactivos, multimedia y materiales accesibles.</p>
+        </article>
+        <article class="card">
+          <h3>Módulo 4: Evaluación</h3>
+          <p>Estrategias de seguimiento, retroalimentación y evaluación en línea.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="herramientas">
+      <h2>Herramientas sugeridas</h2>
+      <div class="grid">
+        <article class="card"><strong>LMS:</strong> Moodle, Google Classroom, Canvas.</article>
+        <article class="card"><strong>Comunicación:</strong> Zoom, Microsoft Teams, Google Meet.</article>
+        <article class="card"><strong>Interactividad:</strong> Genially, Kahoot!, Nearpod.</article>
+        <article class="card"><strong>Evaluación:</strong> Formularios de Google, Quizizz, Socrative.</article>
+      </div>
+      <a class="cta" href="#contacto">Ir a inscripción</a>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto e inscripción</h2>
+      <p>
+        Para inscribirte o resolver dudas, escribe a
+        <a href="mailto:educacionvirtual@institucion.edu">educacionvirtual@institucion.edu</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Curso Herramientas, Recursos y Aplicaciones para la Educación Virtual.
+  </footer>
+</body>
+</html>
